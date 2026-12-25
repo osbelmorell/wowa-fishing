@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: WoWA Fishing
+## Notes: One-key fishing for WoW: Forever: your key casts, then pulls at the splash; one press per action. /wfish
+## Author: osbel
+## Version: 1.0.0
+## OptionalDeps: WoWAssistant
+## SavedVariables: WoWAFishingDB
+
+Core.lua
+Style.lua
+Settings.lua
+Fishing.lua
